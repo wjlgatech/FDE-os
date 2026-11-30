@@ -5,68 +5,69 @@
   {
    "slug": "awesome-mcp-servers",
    "repo": "punkpeye/awesome-mcp-servers",
-   "stars": 90967,
-   "sha": "79cca3e78c9f501fdb4925b907c04c0c4f68735d",
+   "stars": 98661,
+   "sha": "964ca3b8bdcbcad73c54ab83161f6cb2ce3b3338",
    "compiled": true
   },
   {
    "slug": "mcp-servers",
    "repo": "modelcontextprotocol/servers",
-   "stars": 88636,
-   "sha": "d31124c982401739917fd817c2a59db344529c16",
+   "stars": 92372,
+   "sha": "b502fd9fc711de7285977396db3b8a732d1c9f64",
    "compiled": true
   },
   {
    "slug": "ai-engineering-from-scratch",
    "repo": "rohitg00/ai-engineering-from-scratch",
-   "stars": 39592,
-   "sha": "c8b9b9244f3210b840776675175662dacf208264",
+   "stars": 81220,
+   "sha": "2ffed0d603f27f40a2b4b14d3afa6280e63eb880",
    "compiled": true
   },
   {
    "slug": "langfuse",
    "repo": "langfuse/langfuse",
-   "stars": 31426,
-   "sha": "1cb1bbcf6b269fd887a6667796f1a15417cca336",
+   "stars": 38005,
+   "sha": "b752a479ff34cfb4efbba9615b9c9eb93ad5de31",
    "compiled": true
   },
   {
    "slug": "fastmcp",
    "repo": "PrefectHQ/fastmcp",
-   "stars": 26292,
-   "sha": "717f3535f65d3937e5422895ed4a333d895369aa",
+   "stars": 28814,
+   "sha": "2bc048cbacbf4e10f08ae0d8de28945e63f2765c",
    "compiled": true
   },
   {
    "slug": "mcp-registry",
    "repo": "modelcontextprotocol/registry",
-   "stars": 7048,
-   "sha": "29e32c39dcb5e0e2b43974089d959fcc4794eb6d",
+   "stars": 7514,
+   "sha": "56e4b0658e0f3a41bd32c0f0b2d9a531babdb26c",
    "compiled": true
   },
   {
    "slug": "mlrun",
    "repo": "mlrun/mlrun",
-   "stars": 1686,
-   "sha": "7581637d5636b129fd45d89dd00dd017dfdede87",
+   "stars": 1704,
+   "sha": "d068d6db6015fda36622124c6829b989132c899a",
    "compiled": true
   },
   {
    "slug": "awesome-fde-roadmap",
    "repo": "pierpaolo28/Awesome-FDE-Roadmap",
-   "stars": 620,
-   "compiled": false
+   "stars": 1629,
+   "sha": "24d652e6fb63b71a418276b91e755161d5c0debf",
+   "compiled": true
   },
   {
    "slug": "google-fde-interview-guide",
    "repo": "YagyanshB/google-fde-interview-guide",
-   "stars": 313,
+   "stars": 431,
    "compiled": false
   },
   {
    "slug": "pm-github-workflow-repo",
    "repo": "aakashg/pm-github-workflow-repo",
-   "stars": 2,
+   "stars": 5,
    "compiled": false
   }
  ]
